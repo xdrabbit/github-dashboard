@@ -1,0 +1,29 @@
+# Mission Control — Fleet Configuration (Optional)
+# ================================================
+# Place this file as `fleet.yaml` in the project root to display
+# a fleet status bar at the top of the dashboard.
+#
+# If this file doesn't exist, the fleet section is hidden.
+
+name: "My Fleet"
+hosts:
+  - name: prod-01
+    status: online       # online | degraded | offline
+    role: Primary
+    uptime: "45d 12h"
+    cpu: 23
+    memory: 61
+
+  - name: staging-01
+    status: online
+    role: Staging
+    uptime: "12d 8h"
+    cpu: 8
+    memory: 34
+
+  - name: worker-01
+    status: online
+    role: Worker
+    uptime: "45d 12h"
+    cpu: 67
+    memory: 78

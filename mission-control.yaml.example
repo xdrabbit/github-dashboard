@@ -1,0 +1,35 @@
+# Mission Control — Project Configuration (Optional)
+# ================================================
+# Place this file as `mission-control.yaml` in the project root.
+# Any repo not listed here will be auto-configured from git metadata.
+#
+# You can override any or all fields per repo:
+
+# Exclude repos from the dashboard
+exclude:
+  - node_modules
+  - .config
+  - old-experiments
+
+# Mount aliases: map directory names to actual paths
+# Useful when repo directories are symlinks or mounted volumes
+mount_aliases: {}
+  # my-project: /actual/path/to/my-project
+
+# Per-repo overrides (key = directory name)
+repos:
+  api-gateway:
+    name: "API Gateway"
+    codename: "SENTINEL"
+    category: "Backend"
+    purpose: "Central API gateway for all microservices"
+    status: "active"    # active | stable | stale | archived | new
+    next_steps:
+      - "Deploy circuit breaker to staging"
+      - "Load test with 10k connections"
+
+  # mobile-app:
+  #   name: "Mobile App"
+  #   codename: "COMPASS"
+  #   category: "Mobile"
+  #   purpose: "Cross-platform mobile app"
